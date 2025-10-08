@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>訂購表單</title>
+</head>
+<body>
+    <h1>商品資訊</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>商品編號</th>
+                <th>商品名稱</th>
+                <th>規格</th>
+                <th>原價</th>
+                <th>特價</th>
+                <th>庫存</th>
+                <th>評價</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+
+            <tr>
+                <td>P001</td>
+                <td>無線藍芽耳機</td>
+                <td>黑色/白色</td>
+                <td>$2500</td>
+                <td>$1990</td>
+                <td>25</td>
+                <td>★★★★☆</td>
+                
+            </tr>
+
+            <tr>
+                <td>P002</td>
+                <td>USB-C充電線</td>
+                <td>1.5米</td>
+                <td>$499</td>
+                <td>$299</td>
+                <td>50</td>
+                <td>★★★★★</td>
+            </tr>
+
+            <tr>
+                <td>P003</td>
+                <td>行動電源</td>
+                <td>10000mAh</td>
+                <td>$1200</td>
+                <td>$899</td>
+                <td>12</td>
+                <td>★★★★☆</td>
+            </tr>
+
+            <tr>
+                <td>P004</td>
+                <td>行動支架</td>
+                <td>可調式</td>
+                <td>$350</td>
+                <td>$199</td>
+                <td>30</td>
+                <td>★★★☆☆</td>
+            </tr>
+
+            <tr>
+                <td colspan = "5"><strong>總共4項商品</strong></td>
+                <td colspan = "5"><strong>限時特惠中</strong></td>
+            
+            </tr>
+
+        </tbody>
+
+    </table>
+
+
+    <h1>訂購表單</h1>
+
+        <fieldset>
+            <legend>商品選擇</legend>
+            <p>選擇商品</p>
+
+            <input type="checkbox" id="headphones" name="interests" value="headphones">
+            <label for="headphones">無線藍芽耳機 - $1,990</label>
+            <select name="" id="">
+            <option value="black">黑色</option>
+            <option value="black">白色</option>
+            </select>
+            <label for="name">數量：</label>
+            <input  type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+
+
+            <P>
+            <input type="checkbox" id="cable" name="interests" value="cable">
+            <label for="cable">USB-C充電線 - $299</label>
+            <label for="name">數量：</label>
+            <input  type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+            </P>
+
+            <P>
+            <input type="checkbox" id="Power" name="interests" value="Power">
+            <label for="Power">行動電源 - $899</label>
+            <label for="name">數量：</label>
+            <input  type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+            </P>
+
+            <P>
+            <input type="checkbox" id="Stent" name="interests" value="Stent">
+            <label for="Stent">行動支架 - $199</label>
+            <label for="name">數量：</label>
+            <input  type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+            </P>
+
+
+        </fieldset>
+
+
+        <fieldset>
+            <legend>收件人資訊</legend>
+            <p>
+                <label for="name">收件人姓名：</label>
+                <input id="name" name="name" type="text" placeholder="請輸入姓名">
+            </p>
+                
+            <P>
+                <label for="phone">收件人電話：</label>
+                <input id="phone" name="phone" type="tel" placeholder="請輸入電話">
+            </P>
+                
+            <p>
+                <label for="e-mail">電子郵件：</label>
+                <input id="e-mail" name="e-mail" type="email" placeholder="請輸入e-mail">
+            </p>
+
+            <p>
+                <label for="address">收件人地址：</label>
+            <textarea name="address" id="address" rows="5" cols="40" placeholder="請輸入地址"></textarea>
+
+            </p>
+
+
+        </fieldset>
+
+        <fieldset>
+            <legend>配送選項</legend>
+            <p>配送方法</p>
+
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">標準配送 (3–5個工作天) – 免費</label>
+            </P>
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">快速配送 (1–2個工作天) – $100</label>
+            </P>
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">隔夜配送 (次日到達) – $200</label>
+            </P>
+
+            <P>
+            <label for="Time">配送時間：</label>
+            <select name="" id="">
+            <option value="enspecified">不指定</option>
+            <option value="Morning">上午</option>
+            <option value="Afternoon">下午</option> 
+            <option value="Evening">晚上</option>
+            </P>
+            </select>
+
+
+        </fieldset>
+
+        <fieldset>
+            <legend>付款方式</legend>
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">信用卡付款</label>
+            </P>
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">ATM 轉帳</label>
+            </P>
+            <P>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">貨到付款</label>
+            </P>
+
+        </fieldset>
+
+
+        <fieldset>
+            <legend>其他資訊</legend>
+            <p>
+                <label for="name">優惠代碼：</label>
+                <input id="name" name="name" type="text" placeholder="輸入優惠代碼">
+            </p>
+            <P>
+            <label for="address">訂單備註：</label>
+            <textarea name="address" id="address" rows="5" cols="40" placeholder="備註"></textarea>
+            </p>
+
+            <P>
+            <input type="checkbox" id="Information" name="interests" value="Information">
+            <label for="Information">我希望收到最新的商品及優惠資訊</label>
+            </P>
+
+            <P>
+            <input type="checkbox" id="Clause" name="interests" value="Clause">
+            <label for="Clause">我已閱讀並同意服務條款</label>
+            </P>
+
+
+            <button type="submit">卻認訂購</button>
+            <button type="reset">清除表單</button>
+
+
+
+
+        </fieldset>
+
+
+</body>
+</html>
